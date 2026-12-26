@@ -48,6 +48,13 @@ other languages.
 - Windows can't report a pending shutdown, so the menu doesn't reflect changes
   made outside of this mod. After a manual shutdown with Fast Startup, an
   outdated time may be shown until it passes or is canceled.
+
+## Similar mods
+
+[Crazy Time](https://windhawk.net/mods/crazy-time) schedules shutdown, sleep and
+hibernate from a tray panel, with multiple and weekly schedules and warnings. This
+mod only adds a single shutdown timer to the native Power menu. It has no tray
+icon or background process.
 */
 // ==/WindhawkModReadme==
 

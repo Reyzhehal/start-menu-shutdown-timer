@@ -26,6 +26,10 @@ The added items match the native ones and use the Windows display language: Engl
 - Disabling the mod doesn't cancel a scheduled shutdown. Run `shutdown /a` to cancel it.
 - Windows can't report a pending shutdown, so the menu doesn't reflect changes made outside of this mod. After a manual shutdown with Fast Startup, an outdated time may be shown until it passes or is canceled.
 
+## Similar mods
+
+[Crazy Time](https://windhawk.net/mods/crazy-time) schedules shutdown, sleep and hibernate from a tray panel, with multiple and weekly schedules and warnings. This mod only adds a single shutdown timer to the native Power menu. It has no tray icon or background process.
+
 ## License
 
 [MIT](LICENSE)
